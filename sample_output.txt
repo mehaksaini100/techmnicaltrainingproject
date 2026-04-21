@@ -1,0 +1,30 @@
+Enter number of donors: 2
+
+Enter Donor ID: 1
+Enter Name: Rahul
+Enter Blood Group: O+
+Enter Location: CityA
+
+Enter Donor ID: 2
+Enter Name: Aman
+Enter Blood Group: A+
+Enter Location: CityB
+
+Enter Blood Group to Search: O+
+
+Donors Found:
+Donor ID: 1
+Name: Rahul
+Blood Group: O+
+Location: CityA
+
+BFS Traversal:
+CityA CityB CityC CityD
+
+DFS Traversal:
+CityA CityB CityC CityD
+
+Request History:
+O+
+
+Data saved to donors.txt file.
